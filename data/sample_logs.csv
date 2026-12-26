@@ -1,0 +1,12 @@
+timestamp,source,event_type,username,source_ip,message
+2026-12-26 08:00:00,auth,login_failed,ali,192.168.1.10,Invalid password
+2026-12-26 08:00:10,auth,login_failed,ali,192.168.1.10,Invalid password
+2026-12-26 08:00:20,auth,login_failed,ali,192.168.1.10,Invalid password
+2026-12-26 08:01:00,auth,login_success,ali,192.168.1.10,Login successful
+2026-12-26 08:05:00,auth,login_failed,ahmed,192.168.1.15,Invalid password
+2026-12-26 08:10:00,auth,login_success,sara,192.168.1.20,Login successful
+2026-12-26 08:15:00,auth,privilege_change,admin,192.168.1.30,User granted administrator privileges
+2026-12-26 08:16:00,auth,access_denied,ali,192.168.1.10,Access denied to restricted resource
+2026-12-26 08:17:00,auth,access_denied,ali,192.168.1.10,Access denied to restricted resource
+2026-12-26 08:18:00,auth,access_denied,ali,192.168.1.10,Access denied to restricted resource
+2026-12-26 08:20:00,auth,login_success,admin,192.168.1.30,Login successful

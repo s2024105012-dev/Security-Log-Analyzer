@@ -1,0 +1,4 @@
+timestamp,source,event_type,username,source_ip,message
+2026-12-26 09:00:00,auth,login_failed,ali,192.168.1.10,Invalid password
+2026-12-26 09:01:00,auth,login_failed,ahmed,192.168.1.15
+INVALID_DATE,auth,login_success,sara,192.168.1.20,Login successful
